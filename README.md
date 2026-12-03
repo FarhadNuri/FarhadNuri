@@ -49,7 +49,7 @@ const farhad_nuri = {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-0a1628?style=for-the-badge&logo=github&logoColor=67e8f9)](https://github.com/FarhadNuri)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0a1628?style=for-the-badge&logo=netlify&logoColor=67e8f9)](https://farhadnuri.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a1628?style=for-the-badge&logo=netlify&logoColor=67e8f9)](https://farhadnuri.me/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-0a1628?style=for-the-badge&logo=codeforces&logoColor=67e8f9)](https://codeforces.com/profile/63_FarhadNuri)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a1628?style=for-the-badge&logo=linkedin&logoColor=67e8f9)](https://www.linkedin.com/in/farhad-nuri-ba99a62a5/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-0a1628?style=for-the-badge&logo=leetcode&logoColor=67e8f9)](https://leetcode.com/u/DBxWoN5xgS/)
